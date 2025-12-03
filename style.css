@@ -1,0 +1,202 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    background-color: #FDFDFD;
+    margin: 0;
+    padding: 0;
+}
+
+/* ----------------------- NAVBAR ----------------------- */
+.navbar {
+    background-color: #A8DADC !important;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.navbar .navbar-brand {
+    color: #1D3557 !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link {
+    color: #1D3557 !important;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #457B9D !important;
+}
+
+/* ----------------------- HERO (HOME PAGE) ----------------------- */
+.hero {
+    height: 80vh;
+    background-size:  cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+}
+
+/* ----------------------- BUTTONS ----------------------- */
+.btn-primary {
+    background-color: #457B9D;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #1D3557;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ----------------------- CARDS (FEATURES, COURSES, RESULTS) ----------------------- */
+.card {
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    transition: transform 0.4s, box-shadow 0.4s;
+    background-color: #F1FAEE;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+/* Feature Icons */
+.features i, .course-item i {
+    color: #1D3557;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.features .card:hover i, .course-item .card:hover i {
+    color: #457B9D;
+    transform: scale(1.2);
+}
+
+/* ----------------------- FORMS ----------------------- */
+form .form-control {
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+form label {
+    font-weight: 500;
+}
+
+/* Saved Profile / Result Box */
+#savedProfile, #result {
+    background-color: #FDFDFD;
+    color: #1D3557;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+/* ----------------------- COURSES ----------------------- */
+#searchCourse {
+    border-radius: 12px;
+    padding: 15px 20px;
+    font-size: 1rem;
+    box-shadow: inset 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.course-item .card {
+    text-align: center;
+    padding: 40px 20px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #F1FAEE, #A8DADC);
+    border-radius: 25px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    transition: transform 0.4s, box-shadow 0.4s, background 0.4s;
+}
+
+.course-item .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, #A8DADC, #F1FAEE);
+}
+
+.course-item i {
+    font-size: 3rem;
+    color: #1D3557;
+    margin-bottom: 15px;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.course-item .card:hover i {
+    color: #457B9D;
+    transform: scale(1.2);
+}
+
+.course-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.course-desc {
+    font-size: 1.05rem;
+    color: #1D3557;
+}
+
+@media(max-width:768px){
+    .course-item {
+        flex: 0 0 100% !important;
+    }
+    .course-item .card {
+        padding: 30px 15px;
+    }
+}
+
+/* ----------------------- FOOTER ----------------------- */
+footer {
+    color: #1D3557;
+    background-color: #A8DADC;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer a {
+    transition: transform 0.3s, color 0.3s;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    color: #457B9D;
+    transform: scale(1.2);
+}
+
+/* ----------------------- AOS ANIMATION ----------------------- */
+[data-aos] {
+    opacity: 0;
+    transition-property: transform, opacity;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+}
+
+/* ----------------------- RESPONSIVE ----------------------- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
